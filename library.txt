@@ -123,6 +123,7 @@ GV1451 Chernev, Irving, and Fred Reinfeld. WINNING CHESS. Simon & Schuster, 2015
 GV1451 Maizelis, Ilya. The Soviet Chess Primer. Chess Classics, 2014.
 GV1455 Bain, John A. Chess Tactics for Students. Learning Plus, Incorporated, 1993.
 GV1469.15 Kushner, David. Masters of Doom: How Two Guys Created an Empire and Transformed Pop Culture. Random House Trade Paperbacks, 2004.
+GV1469.3 Romero, John. 2023. Doom Guy. Abrams.
 GV1469.3 Macklin, Colleen, and John Sharp. Games, Design and Play: A Detailed Approach to Iterative Game Design. Addison-Wesley Professional, 2016.
 GV1469.33 Stuart, Keith. Sega Mega Drive/Genesis: Collected Works, 2014.
 GV1469.62.D84 Dragons, Dungeons &. Dungeons & Dragons Dungeon Master’s Guide (Core Rulebook, D&D Roleplaying Game). National Geographic Books, 2014.
@@ -130,6 +131,7 @@ GV1469.62.D84 Dragons, Dungeons &. Dungeons & Dragons Monster Manual (Core Ruleb
 GV1469.62.D84 Dragons, Dungeons &. Dungeons & Dragons Player’s Handbook (Core Rulebook, D&D Roleplaying Game). National Geographic Books, 2014.
 GV1469.62.M34 Chapin, Patrick. Next Level Magic: A Guide to Mastering Magic: The Gathering, 2014.
 GV847.8.N3 Duff, Bob. The First Season.
+GV862.5 Posnanski, Joe. 2023. Why We Love Baseball. Penguin.
 GV863.A1 Lindbergh, Ben, and Travis Sawchik. The MVP Machine: How Baseball’s New Nonconformists Are Using Data to Build Better Players. Basic Books, 2019.
 GV875.H64 Reiter, Ben. Astroball: The New Way to Win It All. Crown, 2018.
 GV875.S57 Lindbergh, Ben, and Sam Miller. The Only Rule Is It Has to Work: Our Wild Experiment Building a New Kind of Baseball Team. Macmillan, 2016.
@@ -230,6 +232,7 @@ PR6039.O32 Tolkien, J.R.R. The Two Towers: Being the Second Part of The Lord of 
 PR6039.O32 Tolkien, J.R.R. Unfinished Tales of Númenor and Middle-Earth. William Morrow Paperbacks, 2014.	
 PR6039.O32 Tolkien, J.R.R. (1981) 2023. The Letters of J.R.R. Tolkien. Edited by Humphrey Carpenter. New York, NY: HarperCollinsPublishers.
 PR6062.E33 Carré, John le. 2012. Call for the Dead. Penguin. 
+PS3511.R94 Frost, Robert. Selected poems of Robert Frost: Illustrated edition. Sterling, 2018. 
 PS3553.R48 Crichton, Michael. Sphere: A Novel. Knopf Publishing Group, 1987.
 PS3558.E63 Herbert, Frank. Dune. Penguin, 2016.
 PS3560.O7617 Jordan, Robert. The Eye of the World: Book One of “The Wheel of Time.” Macmillan, 1990.
@@ -317,7 +320,5 @@ Unclassified Atlus, and Shigenori Soejima. Persona 4: Official Design Works. Udo
 Unclassified Caulfield, Anthony, and Nicola Culfield. Britsoft: An Oral History. Read-Only Memories, 2018.
 Unclassified Rockwell, Llewellyn H. Against the State: Anarcho-Capitalist Manifesto, 2014.
 Unclassified Sadler, Matthew. The Silicon Road to Chess Improvement: Chess Engine Training Methods, Opening Strategies & Middlegame Techniques. New In Chess, 2022.
-Unclassified Romero, John. 2023. Doom Guy. Abrams.
-Unclassified Posnanski, Joe. 2023. Why We Love Baseball. Penguin.
 Unclassified Oerberg, Hans H. 2005. Exercitia Latina. I. Indianapolis: Focus, An Imprint Of Hackett Publishing Company, Inc.
 Unclassified Connelly, Bill. 2025. Forward Progress. Chicago Press. 
