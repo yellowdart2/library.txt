@@ -31,6 +31,7 @@ BL860 McCoy, Daniel. The Viking Spirit: An Introduction to Norse Mythology and R
 BR121.2 Lewis, Clive Staples. The Timeless Writings of C.S. Lewis. Familiy Christian Press, 2004.
 BR145.3 Holland, Tom. 2010. The Forge of Christendom : The End of Days and the Epic Rise of the West. New York: Anchor Books.
 BR160.E5 Eusebius, Of Caesarea Bishop Of Caesarea, and Christian Frederic Crusé. 2009. Eusebius’ Ecclesiastical History. Peabody, Mass.: Hendrickson Publishers.
+BR65.A64 Augustine. The City of God. Translated by Marcus Dods. Modern Library, 2000.
 BS1140.2.B63 Boadt, Lawrence. 1984. Reading the Old Testament : An Introduction. New York, N.Y.: Paulist Press.
 BS1235.3 Hamilton, Victor P. The Book of Genesis, Chapters 1-17. Wm. B. Eerdmans Publishing, 1990.
 BS1235.3 Hamilton, Victor P. 1995. The Book of Genesis. Chapters 18-50. Grand Rapids, Mich.: Wm. B. Eerdmans Pub. Co.
@@ -60,6 +61,7 @@ C -- AUXILIARY SCIENCES OF HISTORY
 CB53 Durant, Will. Our Oriental Heritage: Being a History of Civilization in Egypt and the Near East to the Death of Alexander, and in India, China and Japan from the Beginning to Our Own Day, with an Introduction on the Nature and Foundations of Civilization. M J F Books, 1993.
 CB53 Durant, Will. The Life of Greece: Being a History of Greek Civilization from the Beginnings, and of Civilization in the Near East from the Death of Alexander, to the Roman Conquest ; with an Introduction on the Prehistoric Culture of Crete. M J F Books, 1993.
 CB53 Durant, Will. 1992. The Age of Faith : A History of Medieval Civilization--Christian, Islamic, and Judaic-- from Constantine to Dante, A.D. 325-1300. New York: Mjf Books.
+CR4743.J66 Jones, Dan. 2018. The Templars. Penguin.
 
 D -- WORLD HISTORY AND HISTORY OF EUROPE, ASIA, AFRICA, AUSTRALIA, NEW ZEALAND, ETC.
 
@@ -80,6 +82,7 @@ D21 Wells, H. G. The Outline of History: The Roman Empire to the Great War. Barn
 D21.3 Carlin, Dan. Hardcore History: History at the Extremes. Harper, 2019.
 D215.M342 Mahan, A.T. 1915. The Influence of Sea Power Upon History, 1660-1783. 25th ed. Boston: Little, Brown, And Company.
 D25.5 DK. 2021. Battles Map by Map. Penguin.
+D25.M478 The Military History Book. 2025. DK.
 D258.W4 Wedgwood, C V. 2005. The Thirty Years War. New York: New York Review Books.
 D58 Herodotus. The Histories. Penguin Classics, 2003.
 D58.H4713 Herodotus. 2009. The Landmark Herodotus: The Histories. Edited by Robert B Strassler. Translated by Andrea L Purvis. New York: Anchor Books.
@@ -100,6 +103,7 @@ E457.2 Freiling, Thomas. Walking with Lincoln: Spiritual Strength from America�
 E468 Catton, Bruce, and James M Mcpherson. 2005. The Civil War. Boston ; New York: Houghton Mifflin.
 E470.2 Catton, Bruce. 1976. The Army of the Potomac. New York: Doubleday.
 E672 Chernow, Ron. Grant. Penguin, 2017.
+E748.K374 Costigliola, Frank. 2023. Kennan: A Life Between Worlds. Princeton University Press.
 E840.8.T65 Hoffman, David Emanuel. The Billion Dollar Spy: A True Story of Cold War Espionage and Betrayal. Doubleday Books, 2015.
 
 G -- GEOGRAPHY. ANTHROPOLOGY. RECREATION
@@ -232,6 +236,7 @@ PR6039.O32 Tolkien, J.R.R. The Two Towers: Being the Second Part of The Lord of 
 PR6039.O32 Tolkien, J.R.R. Unfinished Tales of Númenor and Middle-Earth. William Morrow Paperbacks, 2014.	
 PR6039.O32 Tolkien, J.R.R. (1981) 2023. The Letters of J.R.R. Tolkien. Edited by Humphrey Carpenter. New York, NY: HarperCollinsPublishers.
 PR6062.E33 Carré, John le. 2012. Call for the Dead. Penguin. 
+PS2384.M6 Melville, Herman. 2018. Moby-Dick. W. W. Norton.
 PS3511.R94 Frost, Robert. Selected poems of Robert Frost: Illustrated edition. Sterling, 2018. 
 PS3553.R48 Crichton, Michael. Sphere: A Novel. Knopf Publishing Group, 1987.
 PS3558.E63 Herbert, Frank. Dune. Penguin, 2016.
@@ -322,3 +327,4 @@ Unclassified Rockwell, Llewellyn H. Against the State: Anarcho-Capitalist Manife
 Unclassified Sadler, Matthew. The Silicon Road to Chess Improvement: Chess Engine Training Methods, Opening Strategies & Middlegame Techniques. New In Chess, 2022.
 Unclassified Oerberg, Hans H. 2005. Exercitia Latina. I. Indianapolis: Focus, An Imprint Of Hackett Publishing Company, Inc.
 Unclassified Connelly, Bill. 2025. Forward Progress. Chicago Press. 
+Unclassified Oyken, Sam R. 2026. The Pickle Factory. Ark Press.
