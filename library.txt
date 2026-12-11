@@ -208,8 +208,10 @@ PA4414.A2 Sophocles, and E F Watling. 1953. Electra and Other Plays : Ajax, Elec
 PA6807.A5 Virgil. The Aeneid: (Penguin Classics Deluxe Edition). Penguin, 2008.
 PA6706.G4 Tacitus, Raw Egg Nationalist. Germania: A New Translation & Commentary.
 PA3975.A2 Euripides, John Davie, and R B Rutherford. 2004. Electra and Other Plays. London ; New York: Penguin Books.
+PG3326.B6 Dostoevsky, Fyodor. Demons. Translated by Richard Pevear and Larissa Volokhonsky. Introduction by Joseph Frank. New York: Everyman's Library, 2000.
 PG3326.B7 Fyodor Dostoyevsky, Richard Pevear, and Larissa Volokhonsky. 1992. The Brothers Karamazov. New York: Knopf.
 PG3326.Z4 Fyodor Dostoyevsky. 2008. Notes from the Underground.
+PG3476.B78 Bulgakov, Mikhail. The Master and Margarita. Translated by Diana Burgin and Katherine Tiernan O’Connor. Afterword and commentary by Ellendea Proffer. New York: The Overlook Press, 2021.
 PG3366 Tolstoy, Leo. War and Peace: 3-Volume Boxed Set; Introduction by R. F. Christian. Everyman’s Library, 1992.
 PL833.I7 Mishima, Yukio. The Temple of the Golden Pavilion: Introduction by Donald Keene. National Geographic Books, 1995.
 PL856.U673 Murakami, Haruki. Hard-Boiled Wonderland and the End of the World. Vintage, 1991.
