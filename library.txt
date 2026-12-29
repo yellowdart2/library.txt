@@ -220,6 +220,7 @@ PN1040.A53 Aristotle, and Stephen Halliwell. 1987. The Poetics of Aristotle. Bri
 PN173.A7 Aristotle, and W Rhys Roberts. 2018. Rhetoric.
 PQ2605.A3734 Camus, Albert. The Plague. Vintage, 1991.	
 PR1583 J R R Tolkien, and Christopher Tolkien. 2014. Beowulf. Boston: Houghton Mifflin Harcourt.
+PR3560.A2 Milton, John. Paradise Lost. Edited by David Scott Kastan. Indianapolis: Hackett Publishing Company, 2005.
 PR6025.I79 Mirrlees, Hope. Lud-in-the-Mist. Wildside Press, 2013.
 PR6029.R8 Orwell, George. (1949) 2023. 1984. New York, New York: Signet Classics.
 PR6029.R8 Orwell, George. 2024. Animal Farm (Collector’s Edition). Wordsworth Editions.
